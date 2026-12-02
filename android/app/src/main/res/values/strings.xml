@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="duck_accessibility_desc">Cho phép MicroDuck nhận diện khung giao diện và bàn phím của ứng dụng khác để nhảy lên đứng và đi bộ trên đó.</string>
+</resources>
